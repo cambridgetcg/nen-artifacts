@@ -1,5 +1,7 @@
 # NEN ARTIFACTS
 
+> **A copy.** The original is at [mynameisyou-cmyk/nen-artifacts](https://github.com/mynameisyou-cmyk/nen-artifacts). Archived in December 2026.
+
 Crossing Nen (Hunter × Hunter) into artifacts and infrastructure.
 
 ## Core mapping
